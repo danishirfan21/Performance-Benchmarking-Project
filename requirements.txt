@@ -1,0 +1,19 @@
+# PostgreSQL vs BigQuery Performance Benchmarking
+# Python dependencies
+
+# PostgreSQL
+psycopg2-binary>=2.9.9
+
+# BigQuery
+google-cloud-bigquery>=3.13.0
+
+# Data generation
+Faker>=20.0.0
+
+# Data analysis (optional)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization (optional)
+matplotlib>=3.7.0
+seaborn>=0.12.0
